@@ -12,7 +12,7 @@ const accent = Color(0xFFB69CFF);
 const muted = Color(0xFFB8C2D9);
 // ---- API KEY: paste your OpenWeatherMap key between the quotes below ----
 const _envKey = String.fromEnvironment('OWM_KEY');
-const _pasteKey = 'PASTE_YOUR_KEY_HERE';
+const _pasteKey = '091ad880511f125c068eb30935a37696';
 final String apiKey = _envKey.isNotEmpty ? _envKey : _pasteKey;
 const _wd = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 const _mo = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
